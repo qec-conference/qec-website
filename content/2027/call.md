@@ -1,5 +1,5 @@
 ---
-title: Call for papers
+title: Call for submissions
 year: 2027
 draft: false
 type: text_page
@@ -10,7 +10,7 @@ menu:
         parent: technical-program
 ---
 
-The call for papers will be published here.
+The submission deadline for contributed talks at QEC 2027 is Friday January 22 23:59 (anywhere on earth). The call for submissions will be published here shortly.
 
 <!-- Draft call, to be reviewed by the PC chairs before publication.
      Dates below are provisional apart from the conference dates themselves.
