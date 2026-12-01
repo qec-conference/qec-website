@@ -1,5 +1,5 @@
 ---
-title: Call for papers
+title: Call for submissions
 year: 2027
 draft: false
 type: text_page
