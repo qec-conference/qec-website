@@ -4,9 +4,9 @@
 <svg
    version="1.1"
    id="svg1"
-   width="1122.52"
-   height="793.70135"
-   viewBox="0 0 1122.52 793.70135"
+   width="868.00775"
+   height="207.77667"
+   viewBox="0 0 868.00774 207.77667"
    xmlns:xlink="http://www.w3.org/1999/xlink"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
@@ -18,7 +18,8 @@
        id="color-profile1" />
   </defs>
   <g
-     id="layer-MC0">
+     id="layer-MC0"
+     transform="translate(-127.79601,-286.34)">
     <path
        id="path1"
        d="m 0,0 c -11.532,0 -20.916,-9.384 -20.916,-20.916 0,-11.533 9.384,-20.916 20.916,-20.916 11.532,0 20.916,9.383 20.916,20.916 C 20.916,-9.384 11.532,0 0,0"
