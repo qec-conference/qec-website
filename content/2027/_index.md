@@ -43,6 +43,7 @@ QEC 2027 is the 9th edition of the International Conference on Quantum Error Cor
 
 |Date |Event|
 |:----|:----|
+| Fri, 22 Jan 2027 | Talk submission deadline |
 | Sun, 6 June 2027 | QEC 2027 tutorials |
 | Mon, 7 - Fri, 11 June 2027 | QEC 2027 |
 {{% /home-keydate-table %}}
